@@ -1,6 +1,6 @@
 # Zane H
 
-ECE + CS at Rice. Mostly systems work and LLM tooling.
+ECE + CS at Rice.
 
 **[pyharness](https://github.com/z3e8/pyharness)** — a runtime for agents whose
 action space is arbitrary Python. Every side effect routes through one broker,
